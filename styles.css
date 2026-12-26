@@ -141,36 +141,9 @@ button, input, select { font: inherit; }
   outline-offset: 3px;
 }
 .tool-card[hidden] { display: none; }
-/* Hexágono vazado (contorno fino), pontas à esquerda e à direita */
-.tool-card__hex {
-  display: block;
-  flex: 0 0 auto;
-  width: 56px;
-  height: 50px;
-  color: var(--red);
-}
-.tool-card__hex > svg {
-  display: block;
-  width: 56px;
-  height: 50px;
-  overflow: visible;
-}
-.tool-card__hex polygon {
-  fill: var(--white);
-  stroke: currentColor;
-  stroke-width: 1.5;
-  stroke-linejoin: round;
-}
-.tool-card__icon {
-  overflow: visible;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 3.5;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.tool-card__icon * { fill: none; }
-.tool-card--development .tool-card__hex { color: var(--gray-mid); }
+/* Ícones ilustrados (assets/icons) */
+.tool-card__icon { display: block; width: 88px; height: 88px; }
+.tool-card--development .tool-card__icon { filter: grayscale(1); opacity: .6; }
 .tool-card h3 {
   margin: 12px 0 0;
   color: var(--charcoal);
