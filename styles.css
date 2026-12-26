@@ -203,3 +203,16 @@ button, input, select { font: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Padrão comum dos dois hubs */
+.tool-card{height:170px;min-height:0;padding:24px 20px 18px}
+.tool-card__icon{width:48px;height:48px}
+.tool-card h3{font-size:16px}
+.tool-card p{font-size:13px;line-height:1.4}
+.tool-card__status{position:absolute;top:12px;right:12px;margin:0;padding:0;font-size:12px}
+.topbar{padding-top:24px}
+.brand__logo{width:34px;height:34px}
+.topbar__enaex{height:40px}
+.hero h1{font-size:32px}
+@media (max-width:780px){.topbar{padding-top:18px}.brand__logo{width:28px;height:28px}.topbar__enaex{height:30px}.hero h1{font-size:26px}}
+@media (max-width:480px){.tool-card{height:auto;min-height:150px}}
