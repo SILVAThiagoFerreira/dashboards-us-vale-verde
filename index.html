@@ -8,8 +8,7 @@
     <meta name="application-name" content="Hub de Dashboards | OpenBlast" />
     <link rel="icon" href="./assets/enaex-favicon.png" type="image/png" />
     <title>Hub de Dashboards | OpenBlast</title>
-    <link rel="stylesheet" href="./styles.css?v=outline-hex-20261018-1" />
-    <script src="./script.js?v=hsec-active-20261002-1" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=cards-2" />
   </head>
   <body>
     <header class="topbar shell" aria-label="Cabeçalho OpenBlast">
@@ -23,40 +22,12 @@
     <main class="shell page">
       <section class="hero">
         <h1>Dashboards</h1>
-        <p class="hero__sub">US Vale Verde · painéis operacionais da unidade</p>
       </section>
 
-      <section class="directory-controls" aria-label="Encontrar dashboards">
-        <div class="directory-search">
-          <label for="dashboard-search">Buscar dashboard</label>
-          <div class="directory-search__field">
-            <input
-              id="dashboard-search"
-              type="search"
-              placeholder="Nome, indicador ou assunto"
-              autocomplete="off"
-              spellcheck="false"
-            />
-            <button id="search-clear" class="search-clear" type="button" hidden aria-label="Limpar busca">Limpar</button>
-          </div>
-        </div>
-
-        <div class="directory-filter">
-          <label for="dashboard-group">Grupo</label>
-          <select id="dashboard-group">
-            <option value="all">Todos os dashboards</option>
-            <option value="gerais">Dashboards gerais</option>
-            <option value="locais">Dashboards locais</option>
-          </select>
-        </div>
-
-        <p id="dashboard-count" class="directory-count" role="status" aria-live="polite">7 de 7 dashboards</p>
-      </section>
-
-      <section id="hub-grid" class="hub-grid" aria-label="Lista de dashboards">
-        <section class="hub-section" data-section="gerais" aria-labelledby="dashboards-gerais">
+      <section class="hub-grid" aria-label="Lista de dashboards">
+        <section class="hub-section" aria-labelledby="grupo-desmonte">
           <header class="hub-section__header">
-            <h2 id="dashboards-gerais">Dashboards gerais</h2>
+            <h2 id="grupo-desmonte">Desmonte</h2>
           </header>
           <div class="tool-grid">
             <a
@@ -64,137 +35,107 @@
               href="https://silvathiagoferreira.github.io/aplicacao-de-emulsao/"
               target="_blank"
               rel="noopener noreferrer"
-              data-group="gerais"
-              data-search="aplicação diária de emulsão acompanhamento operacional operação online"
               aria-label="Abrir Aplicação Diária de Emulsão"
-              aria-describedby="tooltip-emulsao"
             >
               <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><path d="M13 27h5l3-7 4 5 3-9 3 4h4" /></svg></svg>
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><path d="M24 8c8 10 12 16 12 22a12 12 0 0 1-24 0c0-6 4-12 12-22z"/></svg></svg>
               </span>
               <h3>Aplicação Diária de Emulsão</h3>
-              <span id="tooltip-emulsao" class="tool-card__tooltip" role="tooltip"><span class="tool-card__tooltip-status">Online</span>Acompanhamento operacional da aplicação diária de emulsão.</span>
+              <p>Emulsão aplicada por dia, plano e furos.</p>
             </a>
-
-            <a
-              class="tool-card tool-card--development"
-              href="https://silvathiagoferreira.github.io/granulometria-rom/"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-group="gerais"
-              data-search="granulometria material desmontado rom curva granulométrica d80 sph index qualidade desmonte desenvolvimento atualizacao"
-              aria-label="Abrir Granulometria do Material Desmontado ROM — Em desenvolvimento"
-              aria-describedby="tooltip-granulometria"
-            >
-              <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><path d="M14 28v-5m5 5v-9m5 9v-13m5 13v-7m-16 7h19" /></svg></svg>
-              </span>
-              <h3>Granulometria do Material Desmontado (ROM)</h3>
-              <span class="tool-card__status">Em desenvolvimento</span>
-              <span id="tooltip-granulometria" class="tool-card__tooltip" role="tooltip">Curva granulométrica, D80 e SPH Index do material desmontado.</span>
-            </a>
-
-            <a
-              class="tool-card"
-              href="https://silvathiagoferreira.github.io/sismografia-us-vale-verde/"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-group="gerais"
-              data-search="sismografia nbr 9653 vibração ppv frequência airblast distância escalonada segurança desmonte online"
-              aria-label="Abrir Sismografia NBR 9653"
-              aria-describedby="tooltip-sismografia"
-            >
-              <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><path d="M12 24h5l2-5 3 10 3-12 3 8h5" /></svg></svg>
-              </span>
-              <h3>Sismografia (NBR 9653)</h3>
-              <span id="tooltip-sismografia" class="tool-card__tooltip" role="tooltip"><span class="tool-card__tooltip-status">Online</span>Vibração (PPV), frequência, airblast e distância escalonada.</span>
-            </a>
-
-            <a
-              class="tool-card"
-              href="https://silvathiagoferreira.github.io/desvios-inclinacao-azimute-us-vale-verde/"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-group="gerais"
-              data-search="aderência projeto perfuração inclinação azimute profundidade qualidade perfuração online"
-              aria-label="Abrir Aderência ao Projeto de Perfuração"
-              aria-describedby="tooltip-perfuracao"
-            >
-              <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><circle cx="24" cy="20" r="6" /><circle cx="24" cy="20" r="2" /><path d="M24 11v3m0 12v3M15 20h3m12 0h3" /></svg></svg>
-              </span>
-              <h3>Aderência ao Projeto de Perfuração - Inclinação, Azimute e Profundidade</h3>
-              <span id="tooltip-perfuracao" class="tool-card__tooltip" role="tooltip"><span class="tool-card__tooltip-status">Online</span>Aderência ao projeto: ângulo frontal, Δ azimute e Δ profundidade.</span>
-            </a>
-          </div>
-        </section>
-
-        <section class="hub-section" data-section="locais" aria-labelledby="dashboards-locais">
-          <header class="hub-section__header">
-            <h2 id="dashboards-locais">Dashboards locais</h2>
-          </header>
-          <div class="tool-grid">
-            <a
-              class="tool-card tool-card--development"
-              href="https://silvathiagoferreira.github.io/notas-fiscais-us-vale-verde/"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-group="locais"
-              data-search="notas fiscais us vale verde frete total quantidade notas mês logística financeiro desenvolvimento atualizacao"
-              aria-label="Abrir Notas Fiscais US Vale Verde — Em desenvolvimento"
-              aria-describedby="tooltip-notas-fiscais"
-            >
-              <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><path d="M18 15h8l4 4v8h-12zM26 15v5h4M21 23h6m-6 3h6" /></svg></svg>
-              </span>
-              <h3>Notas Fiscais - US Vale Verde</h3>
-              <span class="tool-card__status">Em desenvolvimento</span>
-              <span id="tooltip-notas-fiscais" class="tool-card__tooltip" role="tooltip">Valor do frete, total das NFs, quantidade e número de notas por mês.</span>
-            </a>
-
             <a
               class="tool-card tool-card--development"
               href="https://silvathiagoferreira.github.io/planos-de-fogo-us-vale-verde/"
               target="_blank"
               rel="noopener noreferrer"
-              data-group="locais"
-              data-search="planos de fogo previsto realizado séries temporais aspecto precisão plano tabela planejamento desmonte desenvolvimento atualizacao"
               aria-label="Abrir Planos de Fogo Previsto e Realizado — Em desenvolvimento"
-              aria-describedby="tooltip-planos-fogo"
             >
               <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><path d="M14 17h20M14 22h20M14 27h20M20 13v17m8-17v17" /></svg></svg>
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><path d="M10 12h28M10 24h28M10 36h28M20 8v32"/></svg></svg>
               </span>
               <h3>Planos de Fogo (Previsto × Realizado)</h3>
+              <p>Plano de fogo previsto × realizado.</p>
               <span class="tool-card__status">Em desenvolvimento</span>
-              <span id="tooltip-planos-fogo" class="tool-card__tooltip" role="tooltip">Séries temporais por aspecto, precisão do plano e tabela.</span>
+            </a>
+            <a
+              class="tool-card tool-card--development"
+              href="https://silvathiagoferreira.github.io/granulometria-rom/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir Granulometria do Material Desmontado ROM — Em desenvolvimento"
+            >
+              <span class="tool-card__hex" aria-hidden="true">
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><path d="M8 40C20 40 22 10 40 8M8 8v32h32"/></svg></svg>
+              </span>
+              <h3>Granulometria do Material Desmontado (ROM)</h3>
+              <p>Curva granulométrica, D80 e SPH do material desmontado.</p>
+              <span class="tool-card__status">Em desenvolvimento</span>
+            </a>
+            <a
+              class="tool-card"
+              href="https://silvathiagoferreira.github.io/sismografia-us-vale-verde/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir Sismografia NBR 9653"
+            >
+              <span class="tool-card__hex" aria-hidden="true">
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><path d="M5 24h8l5-13 9 27 6-20 3 6h7"/></svg></svg>
+              </span>
+              <h3>Sismografia (NBR 9653)</h3>
+              <p>Vibração e sobrepressão conforme NBR 9653.</p>
+            </a>
+          </div>
+        </section>
+        <section class="hub-section" aria-labelledby="grupo-operacao">
+          <header class="hub-section__header">
+            <h2 id="grupo-operacao">Perfuração, segurança e logística</h2>
+          </header>
+          <div class="tool-grid">
+            <a
+              class="tool-card"
+              href="https://silvathiagoferreira.github.io/desvios-inclinacao-azimute-us-vale-verde/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir Aderência ao Projeto de Perfuração"
+            >
+              <span class="tool-card__hex" aria-hidden="true">
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><circle cx="24" cy="24" r="12"/><path d="M24 6v10m0 16v10M6 24h10m16 0h10"/></svg></svg>
+              </span>
+              <h3>Aderência ao Projeto de Perfuração - Inclinação, Azimute e Profundidade</h3>
+              <p>Inclinação, azimute e profundidade dos furos.</p>
             </a>
             <a
               class="tool-card"
               href="https://silvathiagoferreira.github.io/kpis-seguranca-trabalho/"
               target="_blank"
               rel="noopener noreferrer"
-              data-group="locais"
-              data-search="hsec segurança do trabalho pessoas processos saúde ocupacional capacitação prevenção ativo"
-              aria-label="Abrir HSEC - Segurança do Trabalho - Pessoas e Processos — Ativo"
-              aria-describedby="tooltip-kpis-seguranca"
+              aria-label="Abrir HSEC - Segurança do Trabalho - Pessoas e Processos"
             >
               <span class="tool-card__hex" aria-hidden="true">
-                <svg viewBox="0 0 40 36" role="img"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="12" y="10" width="16" height="16" viewBox="0 0 48 48"><rect x="7.5" y="7.5" width="33" height="25" rx="2" /><path d="M17 39h14m-7-6v6" /><path d="M24 14l7 3v5c0 5-3 7-7 9-4-2-7-4-7-9v-5z" /><path d="m21 22 2 2 4-5" /></svg></svg>
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><path d="M24 6l15 6v10c0 10-6 16-15 20-9-4-15-10-15-20V12z"/><path d="m17 24 5 5 9-10"/></svg></svg>
               </span>
               <h3>HSEC - Segurança do Trabalho - Pessoas e Processos</h3>
-              <span class="tool-card__status tool-card__status--active">Ativo</span>
-              <span id="tooltip-kpis-seguranca" class="tool-card__tooltip" role="tooltip">Indicadores de saúde ocupacional, capacitação, processos e prevenção.</span>
+              <p>Saúde, capacitação, processos e prevenção.</p>
+            </a>
+            <a
+              class="tool-card tool-card--development"
+              href="https://silvathiagoferreira.github.io/notas-fiscais-us-vale-verde/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir Notas Fiscais US Vale Verde — Em desenvolvimento"
+            >
+              <span class="tool-card__hex" aria-hidden="true">
+                <svg viewBox="0 0 40 36"><polygon points="10,0.75 30,0.75 39.25,18 30,35.25 10,35.25 0.75,18" /><svg class="tool-card__icon" x="10" y="8" width="20" height="20" viewBox="0 0 48 48"><path d="M13 6h16l8 8v28H13zM29 6v9h8M19 25h12m-12 8h12"/></svg></svg>
+              </span>
+              <h3>Notas Fiscais - US Vale Verde</h3>
+              <p>Frete, valores e quantidades das notas por mês.</p>
+              <span class="tool-card__status">Em desenvolvimento</span>
             </a>
           </div>
         </section>
       </section>
 
-      <p id="directory-empty" class="directory-empty" hidden>Nenhum dashboard corresponde aos filtros atuais. Ajuste a busca ou selecione outro grupo.</p>
-
       <footer class="page-footer" aria-label="Rodapé">
-        <p class="page-footer__meta">Hub operacional OpenBlast</p>
         <p class="page-footer__meta">US Vale Verde</p>
       </footer>
     </main>
